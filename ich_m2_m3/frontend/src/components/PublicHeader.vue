@@ -51,7 +51,7 @@ async function handleCommand(command) {
   <header class="site-header">
     <div class="container site-header__inner">
       <router-link class="site-brand" to="/">
-        <span class="site-brand__logo">非</span>
+        <img class="site-brand__logo" src="/logo.png" alt="非遗数字化平台" />
         <span class="site-brand__text">
           <strong>非遗数字化平台</strong>
           <small>INTANGIBLE HERITAGE</small>
@@ -176,13 +176,9 @@ async function handleCommand(command) {
 .site-brand__logo {
   width: 36px;
   height: 36px;
-  border-radius: 9px;
-  display: grid;
-  place-items: center;
-  background: linear-gradient(135deg, #409eff, #337ecc);
-  color: #fff;
-  font-weight: 700;
-  font-size: 18px;
+  object-fit: contain;
+  image-rendering: pixelated;
+  flex-shrink: 0;
 }
 
 .site-brand__text {

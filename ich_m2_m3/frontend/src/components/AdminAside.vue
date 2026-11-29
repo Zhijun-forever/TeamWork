@@ -76,7 +76,7 @@ function go(path) {
 <template>
   <aside class="admin-aside" :class="{ 'is-collapsed': collapsed }">
     <router-link class="admin-aside__brand" to="/admin/dashboard" @click="emit('navigate')">
-      <span class="admin-aside__logo">非</span>
+      <img class="admin-aside__logo" src="/logo.png" alt="非遗数字化平台" />
       <span v-show="!collapsed" class="admin-aside__brand-text">
         <strong>非遗数字化平台</strong>
         <small>MANAGEMENT CONSOLE</small>
@@ -141,12 +141,8 @@ function go(path) {
 .admin-aside__logo {
   width: 34px;
   height: 34px;
-  border-radius: 9px;
-  display: grid;
-  place-items: center;
-  background: #409eff;
-  color: #fff;
-  font-weight: 700;
+  object-fit: contain;
+  image-rendering: pixelated;
   flex-shrink: 0;
 }
 

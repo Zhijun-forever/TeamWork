@@ -8,7 +8,7 @@ const year = new Date().getFullYear()
   <div class="auth-page">
     <aside class="auth-aside">
       <router-link class="auth-aside__brand site-brand" to="/">
-        <span class="site-brand__logo">非</span>
+        <img class="site-brand__logo" src="/logo.png" alt="非遗数字化平台" />
         <span class="site-brand__name">非遗数字化平台</span>
       </router-link>
 
@@ -48,7 +48,7 @@ const year = new Date().getFullYear()
 
     <main class="auth-main">
       <router-link class="auth-mobile-brand site-brand" to="/">
-        <span class="site-brand__logo">非</span>
+        <img class="site-brand__logo" src="/logo.png" alt="非遗数字化平台" />
         <span class="site-brand__name">非遗数字化平台</span>
       </router-link>
       <router-view />
@@ -77,14 +77,14 @@ const year = new Date().getFullYear()
 }
 
 .auth-aside::after {
-  content: "非";
+  content: "";
   position: absolute;
   right: -40px;
   bottom: -90px;
-  color: rgba(64, 158, 255, 0.06);
-  font-size: 360px;
-  font-weight: 600;
-  line-height: 1;
+  width: 360px;
+  height: 360px;
+  background: url("/logo.png") no-repeat center / contain;
+  opacity: 0.06;
   pointer-events: none;
 }
 
@@ -106,16 +106,11 @@ const year = new Date().getFullYear()
 }
 
 .site-brand__logo {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
   width: 30px;
   height: 30px;
-  border-radius: 7px;
-  background: #409eff;
-  color: #fff;
-  font-size: 15px;
-  font-weight: 600;
+  object-fit: contain;
+  image-rendering: pixelated;
+  flex-shrink: 0;
 }
 
 .site-brand__name {

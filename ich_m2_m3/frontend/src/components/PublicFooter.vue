@@ -36,7 +36,7 @@ const columns = [
     <div class="container site-footer__inner">
       <div class="site-footer__brand">
         <router-link class="site-brand" to="/">
-          <span class="site-brand__logo">非</span>
+          <img class="site-brand__logo" src="/logo.png" alt="非遗数字化平台" />
           <span>
             <strong>非遗数字化平台</strong>
             <small>让每一项非遗都被看见、被理解</small>
@@ -85,12 +85,9 @@ const columns = [
 .site-footer__brand .site-brand__logo {
   width: 34px;
   height: 34px;
-  border-radius: 8px;
-  display: grid;
-  place-items: center;
-  background: #409eff;
-  color: #fff;
-  font-weight: 700;
+  object-fit: contain;
+  image-rendering: pixelated;
+  flex-shrink: 0;
 }
 
 .site-footer__brand strong {

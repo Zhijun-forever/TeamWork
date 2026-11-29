@@ -23,7 +23,7 @@ python-dotenv==1.2.4
 # --- 图像处理（封面/附件安全校验、400px 缩略图，Pillow）---
 Pillow==13.0.0
 
-# --- HTTP 客户端（M5：DashScope / SiliconFlow 的 OpenAI 兼容接口调用）---
+# --- HTTP 客户端（M5：token-plan 网关 / SiliconFlow 的 OpenAI 兼容接口调用）---
 requests==2.34.2
 
 # --- 测试（tests/ 套件；运行：python -m pytest -q）---

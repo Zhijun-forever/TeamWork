@@ -130,6 +130,7 @@ class ChatMode(str, Enum):
     RAG = "rag"              # 正常：检索 + 通义千问生成
     RETRIEVAL = "retrieval"  # 降级：模型失败，返回检索片段
     KEYWORD = "keyword"      # 兜底：嵌入服务不可用，SQL LIKE 关键词检索
+    REJECT = "reject"        # 拒答：问题超出非遗范围（V2.0 §4.24，仍扣次数）
 
 
 # ---------------------------------------------------------------------------
@@ -587,7 +588,7 @@ class ChatLog(db.Model):
     __tablename__ = "chat_log"
     __table_args__ = (
         db.CheckConstraint(
-            "mode IS NULL OR mode IN ('rag', 'retrieval', 'keyword')", name="ck_chat_mode"
+            "mode IS NULL OR mode IN ('rag', 'retrieval', 'keyword', 'reject')", name="ck_chat_mode"
         ),
         db.Index("ix_chat_user_time", "user_id", "created_at"),                # 15 次/天限流查询
     )

@@ -119,7 +119,9 @@ def create_app(test_config: Optional[Mapping[str, Any]] = None) -> Flask:
         WTF_CSRF_TIME_LIMIT=None,  # 会话内 token 不过期，避免长表单填写后提交 400
         # --- AI 配置（M5 rag_service 读取；密钥一律环境变量注入） ---
         DASHSCOPE_API_KEY=os.environ.get("DASHSCOPE_API_KEY", ""),
-        QWEN_MODEL=os.environ.get("QWEN_MODEL", "qwen-turbo"),
+        QWEN_MODEL=os.environ.get("QWEN_MODEL", "qwen3.8-max"),
+        # 生成服务 OpenAI 兼容基地址：默认 token-plan 网关；换服务商只改 .env，代码不动
+        QWEN_BASE_URL=os.environ.get("QWEN_BASE_URL", "https://token-plan.maas.qianwenaiapi.com/compatible-mode/v1"),
         QWEN_MAX_TOKENS=400,               # 报告 2.1：max_tokens=400 控费
         SILICONFLOW_API_KEY=os.environ.get("SILICONFLOW_API_KEY", ""),
         EMBEDDING_MODEL=os.environ.get("EMBEDDING_MODEL", "BAAI/bge-m3"),

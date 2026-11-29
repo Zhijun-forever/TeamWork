@@ -1,0 +1,442 @@
+{
+ "generated_at": "2026-11-26",
+ "projects": 1557,
+ "inheritors": 3057,
+ "regions": 33,
+ "groups": 36,
+ "categories": 10,
+ "batches": 5,
+ "resources": 1114,
+ "images": 511,
+ "project_resources": 498,
+ "inheritor_resources": 158,
+ "region_resources": 185,
+ "gallery_resources": 273,
+ "commons_images": 29,
+ "provinces": [
+  {
+   "name": "浙江省",
+   "project_count": 113,
+   "inheritor_count": 196,
+   "category_count": 10,
+   "new_count": 94,
+   "extended_count": 19,
+   "resource_count": 34,
+   "image_count": 20
+  },
+  {
+   "name": "云南省",
+   "project_count": 103,
+   "inheritor_count": 125,
+   "category_count": 10,
+   "new_count": 93,
+   "extended_count": 10,
+   "resource_count": 27,
+   "image_count": 7
+  },
+  {
+   "name": "新疆维吾尔自治区",
+   "project_count": 79,
+   "inheritor_count": 114,
+   "category_count": 10,
+   "new_count": 58,
+   "extended_count": 21,
+   "resource_count": 27,
+   "image_count": 7
+  },
+  {
+   "name": "山东省",
+   "project_count": 74,
+   "inheritor_count": 102,
+   "category_count": 9,
+   "new_count": 55,
+   "extended_count": 19,
+   "resource_count": 29,
+   "image_count": 9
+  },
+  {
+   "name": "贵州省",
+   "project_count": 74,
+   "inheritor_count": 94,
+   "category_count": 10,
+   "new_count": 56,
+   "extended_count": 18,
+   "resource_count": 29,
+   "image_count": 10
+  },
+  {
+   "name": "湖北省",
+   "project_count": 64,
+   "inheritor_count": 102,
+   "category_count": 9,
+   "new_count": 47,
+   "extended_count": 17,
+   "resource_count": 31,
+   "image_count": 18
+  },
+  {
+   "name": "福建省",
+   "project_count": 63,
+   "inheritor_count": 143,
+   "category_count": 10,
+   "new_count": 51,
+   "extended_count": 12,
+   "resource_count": 34,
+   "image_count": 15
+  },
+  {
+   "name": "山西省",
+   "project_count": 61,
+   "inheritor_count": 149,
+   "category_count": 9,
+   "new_count": 50,
+   "extended_count": 11,
+   "resource_count": 27,
+   "image_count": 10
+  },
+  {
+   "name": "江苏省",
+   "project_count": 61,
+   "inheritor_count": 178,
+   "category_count": 9,
+   "new_count": 44,
+   "extended_count": 17,
+   "resource_count": 30,
+   "image_count": 15
+  },
+  {
+   "name": "四川省",
+   "project_count": 59,
+   "inheritor_count": 105,
+   "category_count": 9,
+   "new_count": 49,
+   "extended_count": 10,
+   "resource_count": 35,
+   "image_count": 16
+  },
+  {
+   "name": "广东省",
+   "project_count": 58,
+   "inheritor_count": 132,
+   "category_count": 9,
+   "new_count": 44,
+   "extended_count": 14,
+   "resource_count": 35,
+   "image_count": 21
+  },
+  {
+   "name": "湖南省",
+   "project_count": 56,
+   "inheritor_count": 121,
+   "category_count": 10,
+   "new_count": 43,
+   "extended_count": 13,
+   "resource_count": 28,
+   "image_count": 11
+  },
+  {
+   "name": "河南省",
+   "project_count": 54,
+   "inheritor_count": 125,
+   "category_count": 9,
+   "new_count": 43,
+   "extended_count": 11,
+   "resource_count": 22,
+   "image_count": 3
+  },
+  {
+   "name": "青海省",
+   "project_count": 50,
+   "inheritor_count": 88,
+   "category_count": 9,
+   "new_count": 38,
+   "extended_count": 12,
+   "resource_count": 26,
+   "image_count": 7
+  },
+  {
+   "name": "河北省",
+   "project_count": 49,
+   "inheritor_count": 149,
+   "category_count": 9,
+   "new_count": 37,
+   "extended_count": 12,
+   "resource_count": 26,
+   "image_count": 10
+  },
+  {
+   "name": "内蒙古自治区",
+   "project_count": 48,
+   "inheritor_count": 82,
+   "category_count": 10,
+   "new_count": 35,
+   "extended_count": 13,
+   "resource_count": 29,
+   "image_count": 7
+  },
+  {
+   "name": "广西壮族自治区",
+   "project_count": 46,
+   "inheritor_count": 49,
+   "category_count": 10,
+   "new_count": 39,
+   "extended_count": 7,
+   "resource_count": 23,
+   "image_count": 3
+  },
+  {
+   "name": "江西省",
+   "project_count": 46,
+   "inheritor_count": 69,
+   "category_count": 9,
+   "new_count": 37,
+   "extended_count": 9,
+   "resource_count": 23,
+   "image_count": 4
+  },
+  {
+   "name": "陕西省",
+   "project_count": 46,
+   "inheritor_count": 78,
+   "category_count": 10,
+   "new_count": 32,
+   "extended_count": 14,
+   "resource_count": 27,
+   "image_count": 7
+  },
+  {
+   "name": "西藏自治区",
+   "project_count": 43,
+   "inheritor_count": 96,
+   "category_count": 9,
+   "new_count": 28,
+   "extended_count": 15,
+   "resource_count": 26,
+   "image_count": 4
+  },
+  {
+   "name": "北京市",
+   "project_count": 42,
+   "inheritor_count": 124,
+   "category_count": 8,
+   "new_count": 33,
+   "extended_count": 9,
+   "resource_count": 22,
+   "image_count": 2
+  },
+  {
+   "name": "安徽省",
+   "project_count": 35,
+   "inheritor_count": 119,
+   "category_count": 8,
+   "new_count": 29,
+   "extended_count": 6,
+   "resource_count": 28,
+   "image_count": 7
+  },
+  {
+   "name": "甘肃省",
+   "project_count": 35,
+   "inheritor_count": 68,
+   "category_count": 10,
+   "new_count": 23,
+   "extended_count": 12,
+   "resource_count": 25,
+   "image_count": 11
+  },
+  {
+   "name": "重庆市",
+   "project_count": 29,
+   "inheritor_count": 59,
+   "category_count": 8,
+   "new_count": 20,
+   "extended_count": 9,
+   "resource_count": 25,
+   "image_count": 11
+  },
+  {
+   "name": "吉林省",
+   "project_count": 24,
+   "inheritor_count": 21,
+   "category_count": 8,
+   "new_count": 20,
+   "extended_count": 4,
+   "resource_count": 22,
+   "image_count": 7
+  },
+  {
+   "name": "上海市",
+   "project_count": 22,
+   "inheritor_count": 120,
+   "category_count": 7,
+   "new_count": 15,
+   "extended_count": 7,
+   "resource_count": 26,
+   "image_count": 8
+  },
+  {
+   "name": "海南省",
+   "project_count": 22,
+   "inheritor_count": 19,
+   "category_count": 6,
+   "new_count": 19,
+   "extended_count": 3,
+   "resource_count": 21,
+   "image_count": 3
+  },
+  {
+   "name": "辽宁省",
+   "project_count": 22,
+   "inheritor_count": 58,
+   "category_count": 8,
+   "new_count": 16,
+   "extended_count": 6,
+   "resource_count": 25,
+   "image_count": 10
+  },
+  {
+   "name": "黑龙江省",
+   "project_count": 21,
+   "inheritor_count": 30,
+   "category_count": 8,
+   "new_count": 15,
+   "extended_count": 6,
+   "resource_count": 27,
+   "image_count": 7
+  },
+  {
+   "name": "天津市",
+   "project_count": 19,
+   "inheritor_count": 42,
+   "category_count": 7,
+   "new_count": 10,
+   "extended_count": 9,
+   "resource_count": 25,
+   "image_count": 8
+  },
+  {
+   "name": "宁夏回族自治区",
+   "project_count": 16,
+   "inheritor_count": 22,
+   "category_count": 8,
+   "new_count": 6,
+   "extended_count": 10,
+   "resource_count": 24,
+   "image_count": 4
+  },
+  {
+   "name": "中央直属",
+   "project_count": 14,
+   "inheritor_count": 68,
+   "category_count": 5,
+   "new_count": 10,
+   "extended_count": 4,
+   "resource_count": 21,
+   "image_count": 5
+  },
+  {
+   "name": "澳门特别行政区",
+   "project_count": 5,
+   "inheritor_count": 7,
+   "category_count": 4,
+   "new_count": 4,
+   "extended_count": 1,
+   "resource_count": 14,
+   "image_count": 5
+  },
+  {
+   "name": "香港特别行政区",
+   "project_count": 4,
+   "inheritor_count": 3,
+   "category_count": 4,
+   "new_count": 0,
+   "extended_count": 4,
+   "resource_count": 14,
+   "image_count": 5
+  },
+  {
+   "name": "全国",
+   "project_count": 0,
+   "inheritor_count": 0,
+   "category_count": 0,
+   "new_count": 0,
+   "extended_count": 0,
+   "resource_count": 226,
+   "image_count": 226
+  },
+  {
+   "name": "台湾省",
+   "project_count": 0,
+   "inheritor_count": 0,
+   "category_count": 0,
+   "new_count": 0,
+   "extended_count": 0,
+   "resource_count": 1,
+   "image_count": 0
+  }
+ ],
+ "category_stats": [
+  {
+   "name": "传统技艺",
+   "project_count": 287
+  },
+  {
+   "name": "传统音乐",
+   "project_count": 189
+  },
+  {
+   "name": "民俗",
+   "project_count": 183
+  },
+  {
+   "name": "传统戏剧",
+   "project_count": 171
+  },
+  {
+   "name": "民间文学",
+   "project_count": 167
+  },
+  {
+   "name": "曲艺",
+   "project_count": 145
+  },
+  {
+   "name": "传统舞蹈",
+   "project_count": 144
+  },
+  {
+   "name": "传统美术",
+   "project_count": 139
+  },
+  {
+   "name": "传统体育、游艺与杂技",
+   "project_count": 109
+  },
+  {
+   "name": "传统医药",
+   "project_count": 23
+  }
+ ],
+ "batch_stats": [
+  {
+   "name": "2008(第二批)",
+   "project_count": 657
+  },
+  {
+   "name": "2006(第一批)",
+   "project_count": 518
+  },
+  {
+   "name": "2011(第三批)",
+   "project_count": 355
+  },
+  {
+   "name": "2021(第五批)",
+   "project_count": 325
+  },
+  {
+   "name": "2014(第四批)",
+   "project_count": 306
+  }
+ ]
+}

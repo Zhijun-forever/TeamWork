@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>非遗资源库 · 非遗数字化管理平台</title>
+  <link rel="stylesheet" href="../assets/css/element.css">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+  <div id="site-header" data-active="resources"></div>
+
+  <main class="site-main">
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-hero__title">非遗资源库</h1>
+        <p class="page-hero__desc">
+          项目照片、传承人小传、地区影像、全国图集与文字记载，按地区、门类和资源类型组织；每条资源均保留来源页面与图片说明。
+        </p>
+      </div>
+    </section>
+
+    <div class="page-body">
+      <div class="container">
+        <div class="res-stats" id="res-stats">
+          <div class="res-stat">
+            <span class="res-stat__value" id="res-stat-projects">1557</span>
+            <span class="res-stat__label">国家级项目</span>
+          </div>
+          <div class="res-stat">
+            <span class="res-stat__value" id="res-stat-inheritors">3057</span>
+            <span class="res-stat__label">代表性传承人</span>
+          </div>
+          <div class="res-stat">
+            <span class="res-stat__value" id="res-stat-resources">1114</span>
+            <span class="res-stat__label">资源条目</span>
+          </div>
+          <div class="res-stat">
+            <span class="res-stat__value" id="res-stat-images">511</span>
+            <span class="res-stat__label">本地图片</span>
+          </div>
+        </div>
+
+        <div class="el-card filter-panel">
+          <div class="el-card__body">
+            <div class="filter-row">
+              <div class="filter-item filter-item--wide">
+                <label class="filter-label" for="res-q">关键词</label>
+                <div class="el-input">
+                  <span class="el-input__prefix">
+                    <span class="el-icon el-icon--sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.2-3.2"/></svg></span>
+                  </span>
+                  <input class="el-input__inner" id="res-q" type="search" placeholder="项目、传承人、地区、图片说明">
+                </div>
+              </div>
+              <div class="filter-item">
+                <label class="filter-label" for="res-province">地区</label>
+                <div class="el-select">
+                  <select id="res-province">
+                    <option>全部地区</option>
+                  </select>
+                </div>
+              </div>
+              <div class="filter-item">
+                <label class="filter-label" for="res-type">类型</label>
+                <div class="el-select">
+                  <select id="res-type">
+                    <option>全部类型</option>
+                    <option>项目</option>
+                    <option>传承人</option>
+                    <option>地区影像</option>
+                    <option>地区概览</option>
+                    <option>图集</option>
+                  </select>
+                </div>
+              </div>
+              <div class="filter-item">
+                <label class="filter-label" for="res-category">门类</label>
+                <div class="el-select">
+                  <select id="res-category">
+                    <option>全部门类</option>
+                  </select>
+                </div>
+              </div>
+              <div class="filter-item">
+                <label class="filter-label" for="res-sort">排序</label>
+                <div class="el-select">
+                  <select id="res-sort">
+                    <option value="default">默认排序</option>
+                    <option value="images">图片优先</option>
+                    <option value="title">名称排序</option>
+                  </select>
+                </div>
+              </div>
+              <div class="filter-actions">
+                <button class="el-button" type="button" id="res-reset">重置筛选</button>
+              </div>
+            </div>
+            <div class="active-filters">
+              <span id="res-active">当前显示全部资源</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="result-bar">
+          <span id="res-count">正在加载资源…</span>
+          <span>图片与文字均来自公开来源，详见条目内说明</span>
+        </div>
+
+        <div class="project-grid" id="resource-grid"></div>
+
+        <div class="res-empty" id="res-empty" hidden>
+          <div class="res-empty__title">没有匹配的资源</div>
+          <p>可以尝试减少筛选条件，或换一个关键词。</p>
+        </div>
+
+        <div class="res-more-wrap">
+          <button class="el-button el-button--primary" type="button" id="res-more" hidden>加载更多</button>
+        </div>
+
+        <p class="muted-note mt-16">
+          说明：图片与文字版权归原作者及原网站所有，本资源包仅用于教学、研究与原型演示，不用于商业用途；引用请保留来源页面与图片说明。
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <div class="res-dialog" id="res-dialog" hidden></div>
+
+  <div id="site-footer"></div>
+  <script src="../assets/js/api.js"></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/media-data.js"></script>
+  <script src="../assets/js/media.js"></script>
+</body>
+</html>

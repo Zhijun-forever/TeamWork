@@ -1,0 +1,32 @@
+{
+ "generated_at": "2026-11-27",
+ "schema": "V1.1 / 14 tables",
+ "source": {
+  "projects": 1557,
+  "inheritors": 3057,
+  "resources": 1114,
+  "media": 511
+ },
+ "curated": {
+  "projects": 120,
+  "categories": 10,
+  "provinces": 34,
+  "media": 170
+ },
+ "categories": {
+  "曲艺": 30,
+  "传统美术": 18,
+  "传统音乐": 17,
+  "传统戏剧": 15,
+  "传统技艺": 10,
+  "民俗": 11,
+  "传统舞蹈": 9,
+  "民间文学": 5,
+  "传统体育、游艺与杂技": 2,
+  "传统医药": 3
+ },
+ "notes": [
+  "资源库、传承人、通知、media_file 不在 V1.1 数据库范围，未生成。",
+  "项目图片写入 media_asset；作者/许可不进入数据库。"
+ ]
+}

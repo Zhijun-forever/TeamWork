@@ -463,6 +463,7 @@ class Certification(db.Model):
     reviewed_by = db.Column(db.Integer, db.ForeignKey("user.id"), nullable=True)
     reviewed_at = db.Column(db.DateTime, nullable=True)
     comment = db.Column(db.String(255), nullable=True)                        # 审核意见
+    reason = db.Column(db.String(255), nullable=True)                         # 申请理由（API-11 apply 可选；数据库表设计 V1.1）
 
     user = db.relationship("User", foreign_keys=[user_id], backref="certifications")
     reviewer = db.relationship("User", foreign_keys=[reviewed_by], backref="reviewed_certifications")

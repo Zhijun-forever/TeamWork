@@ -1,0 +1,28 @@
+# ============================================================================
+# 非遗数字化管理平台 · 依赖清单（FastAPI 版 / 2026-11-30）
+# 安装：python -m pip install -r requirements.txt
+# 说明：Flask / Flask-SQLAlchemy / Flask-Login / Flask-WTF 已移除，
+#       旧版依赖清单见 legacy_flask/requirements-flask.txt。
+# ============================================================================
+
+# ===== 运行时（FastAPI）=====
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9        # multipart 表单与文件上传
+pydantic>=2.7
+
+# ===== 数据层 =====
+sqlalchemy>=2.0,<2.2
+python-dotenv>=1.0             # .env 注入
+
+# ===== 安全 / 兼容 =====
+werkzeug>=3.0                  # 沿用 scrypt 密码哈希（与历史数据兼容）
+itsdangerous>=2.1              # 签名 Cookie 会话（starlette SessionMiddleware）
+
+# ===== 业务依赖 =====
+pillow>=10.0                   # 封面校验 / 400px 缩略图
+requests>=2.31                 # 腾讯地图 WebService、千问 / SiliconFlow HTTP 调用
+
+# ===== 开发与测试 =====
+pytest>=8.0
+httpx>=0.27                    # fastapi.testclient 依赖
